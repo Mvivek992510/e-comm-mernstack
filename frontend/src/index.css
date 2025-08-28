@@ -1,0 +1,190 @@
+* {
+  font-weight: bold;
+}
+.navbar-ul {
+  display: flex;
+  list-style: none;
+  padding: 5px;
+  margin: 0;                              /* Remove auto margin */
+  background-color: #080852;
+  align-items: center;
+  height: 40px;                           /* Increase height for better UX */
+  position: fixed;                        /* Stick to top */
+  top: 0;
+  left: 0;
+  right: 0;
+
+}
+.navbar-ul li {
+  margin: 15px;
+}
+.navbar-ul li a {
+  text-decoration: none;
+  color: rgb(244, 237, 237);
+  font-weight: bold;          
+  text-transform: uppercase;  
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+.navbar-ul li a:hover {
+  color: yellow;
+}
+.navbar-right {
+  justify-content: flex-end;
+}
+.invalid-input{
+  color: red;
+  margin-bottom: -20px;
+  display: flex;
+  margin-left: 20px;
+}
+
+.footer {
+  background-color: #030324; 
+  color: #f9fafb;            
+  text-align: center;
+  padding: 1rem 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+  box-shadow: 0 -2px 5px rgba(241, 230, 230, 0.1);
+}
+
+
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #eae5e5;
+  padding-top: 100px;            
+}
+
+
+.signup-container h1 {
+  margin: 50px;
+  color: #333;
+  
+}
+
+
+.input-box {
+  width: 300px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #3c00ff;
+}
+.submit-button {
+  background-color: #333;      
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+.submit-button:hover {
+  background-color: #555;       /* subtle hover effect */
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  min-height: 100vh;
+  background-color: #eae5e5;
+  padding-top: 80px;             
+}
+
+.login-container h1 {
+  margin-bottom: none;
+  color: #333;
+  padding: 40px;
+}
+
+.input-box {
+  width: 300px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #3c00ff;
+}
+
+.submit-button {
+  background-color: #333;
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+.submit-button:hover {
+  background-color: #555;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #eae5e5;
+  padding-top: 100px;            
+}
+
+.inputBox {
+  width: 300px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.appButton {
+  background-color: #333;
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+.product-list{
+  text-align: center;
+  margin-top: 50px;
+}
+.product-list ul li {
+  display: inline-block;
+  border: 1px solid skyblue;
+  padding: 5px;
+  width: 150px;
+}
